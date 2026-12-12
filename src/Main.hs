@@ -108,11 +108,11 @@ config =
             , "--list=12"
             , "--prefix=   -> "
             , "--scrollbar=autohide"
-            , "--fn=FiraCode 9"
+            , "--fn=FiraCode 11"
             , "--tf=#cccccc"
             , "--ff=#ffffff"
-            , "--hf=#ffffff"
-            , "--hb=#44aa77"
+            , "--hf=#000000"
+            , "--hb=#ffff00"
             , "--scf=#cccccc"
             ]
           <> showDefault
